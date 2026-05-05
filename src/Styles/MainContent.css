@@ -1,0 +1,5 @@
+.main-content {
+  flex: 3;
+  padding: 24px;
+  overflow-y: auto;
+}

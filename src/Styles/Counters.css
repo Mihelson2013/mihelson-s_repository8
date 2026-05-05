@@ -1,0 +1,35 @@
+.counters {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.counter-item {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.counter-label {
+  display: block;
+  font-size: 14px;
+  color: #6c757d;
+  margin-bottom: 8px;
+}
+
+.counter-value {
+  font-size: 24px;
+  font-weight: bold;
+  color: #495057;
+}
+
+.counter-value.done {
+  color: #40c057;
+}
+
+.counter-value.overdue {
+  color: #fa5252;
+}

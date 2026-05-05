@@ -1,0 +1,25 @@
+.filters {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.filter-group {
+  flex: 1;
+}
+
+.search-input,
+.subject-select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+}
+
+.search-input:focus,
+.subject-select:focus {
+  outline: none;
+  border-color: #4dabf7;
+}

@@ -1,0 +1,85 @@
+/* Альтернативный вариант с градиентами */
+
+.tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+  padding: 15px;
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.tab-btn {
+  padding: 12px 24px;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  background: white;
+  color: #64748b;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  flex: 1;
+  max-width: 150px;
+}
+
+.tab-btn:hover {
+  background: #f8fafc;
+  color: #475569;
+  border-color: #e2e8f0;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.tab-btn.active {
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  color: white;
+  border-color: transparent;
+  box-shadow: 0 4px 15px rgba(79, 70, 229, 0.4);
+}
+
+.tab-btn.active:hover {
+  background: linear-gradient(135deg, #4338ca 0%, #6d28d9 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(79, 70, 229, 0.5);
+}
+
+/* Эффект пульсации для активной вкладки */
+@keyframes pulse {
+  0% {
+    box-shadow: 0 4px 15px rgba(79, 70, 229, 0.4);
+  }
+  50% {
+    box-shadow: 0 4px 20px rgba(79, 70, 229, 0.6);
+  }
+  100% {
+    box-shadow: 0 4px 15px rgba(79, 70, 229, 0.4);
+  }
+}
+
+.tab-btn.active {
+  animation: pulse 2s infinite;
+}
+
+/* Иконки для вкладок (если нужно добавить иконки в будущем) */
+.tab-btn::before {
+  margin-right: 8px;
+  font-size: 16px;
+}
+
+.tab-btn[data-view="all"]::before {
+  content: "📋";
+}
+
+.tab-btn[data-view="today"]::before {
+  content: "📅";
+}
+
+.tab-btn[data-view="week"]::before {
+  content: "🗓️";
+}
+
+.tab-btn[data-view="done"]::before {
+  content: "✅";
+}
